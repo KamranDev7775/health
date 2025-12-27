@@ -1,0 +1,11 @@
+# Environment variables
+.env
+
+# API Keys
+*.key
+
+# Node modules (if using Node.js)
+node_modules/
+
+# Logs
+*.log
